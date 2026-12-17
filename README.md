@@ -2,7 +2,7 @@
 
 # Hi, I'm Mohit Kumar 👋
 
-### B.Tech IT Student | Full-Stack Development | AI Applications | DSA & C++
+### B.Tech IT Student | Frontend Development | DSA & C++
 
 <p>
   <a href="https://mohit-kr-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
@@ -19,33 +19,36 @@
 
 ## About Me
 
-I'm a B.Tech Information Technology student interested in building useful software and solving problems through code. I focus on **Data Structures & Algorithms with C++**, full-stack web development, and AI-powered applications.
+I'm a B.Tech Information Technology student interested in building useful software and solving problems through code. My main focus is **frontend development and Data Structures & Algorithms with C++**. Frontend is where I can write code independently. I also explore full-stack and AI applications using AI-assisted development while gradually learning the underlying technologies.
 
 - Strengthening problem-solving skills through regular DSA practice and LeetCode contests
-- Building full-stack applications with APIs, authentication, and databases
-- Exploring AI agent evaluation, reliability, and testing
+- Building frontend interfaces and improving my web development fundamentals
+- Exploring backend development and AI applications through AI-assisted projects
 - Interested in software engineering, clean implementation, and learning by building
 - Currently preparing for software development internships and SDE opportunities
 
-## What I Work With
+## Skills & Familiarity
 
 | Area | Technologies |
 |---|---|
 | Programming | C++, C, Python, Java, JavaScript |
 | DSA | Data Structures, Algorithms, Problem Solving, Competitive Programming |
-| Web Development | HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS |
-| Backend & Databases | REST APIs, FastAPI, PostgreSQL, Supabase |
-| Tools & Platforms | Git, GitHub, VS Code, Linux, Docker, Vercel, Netlify |
+| Frontend Development | HTML, CSS, JavaScript |
+| Tools & Deployment | Git, GitHub, VS Code, Vercel, Netlify |
+| Basic Familiarity | Supabase |
+| Exploring | React, Next.js, Tailwind CSS, backend development |
 
 ## Featured Projects
 
+My projects include frontend work and AI-assisted experiments with full-stack and AI applications. Project technologies do not necessarily represent skills I can use independently.
+
 ### AgentGuard — AI Agent Evaluation & Reliability Engine
-An AI agent testing platform focused on adversarial scenarios, sandboxed execution, trace analysis, failure classification, and reliability scoring.
+An AI-assisted project exploring agent testing, execution traces, failure classification, and reliability scoring.
 
 [Repository](https://github.com/Mohitkumar44/AI_Agent_Evaluation_-_Reliability_Engine)
 
 ### SpendWise — Student Expense Tracker
-A full-stack expense tracker with authentication, expense management, monthly budgets, and spending analytics. Built with Next.js, TypeScript, and Supabase (PostgreSQL).
+A full-stack expense tracker with authentication, expense management, monthly budgets, and spending analytics. Developed as an AI-assisted full-stack project.
 
 [Repository](https://github.com/Mohitkumar44/Full-Stack_Mini_Project_and_Deployment)
 
