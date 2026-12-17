@@ -12,7 +12,7 @@
 
 ![Career focus](https://img.shields.io/badge/Open%20to-Software%20Engineering%20Internships-0891B2?style=flat-square)
 
-[About](#about-me) · [Toolkit](#01--technical-toolkit) · [Work](#02--selected-work) · [DSA](#03--problem-solving) · [Journey](#04--development-journey)
+[About](#about-me) · [Toolkit](#01--technical-toolkit) · [Work](#02--selected-work) · [DSA](#03--coding--problem-solving) · [Education](#04--beyond-the-code)
 
 </div>
 
@@ -20,7 +20,7 @@
 
 ## About Me
 
-<img align="right" width="220" src="https://raw.githubusercontent.com/Mohitkumar44/Mohitkumar44/main/assets/coding.svg" alt="Animated coding workspace" />
+<img align="right" width="230" src="https://raw.githubusercontent.com/Mohitkumar44/Mohitkumar44/main/assets/workspace.svg" alt="Animated abstract developer workspace" />
 
 I'm an IT undergraduate focused on **frontend development and problem solving with C++**. I independently build frontend interfaces with HTML, CSS and JavaScript, and explore full-stack and AI applications through AI-assisted development while learning the underlying technologies.
 
@@ -139,48 +139,51 @@ My developer profile, selected work and learning journey.
 
 </div>
 
-## 03 · Problem Solving
+## 03 · Coding & Problem Solving
 
 <div align="center">
 
-<sub>DATA STRUCTURES & ALGORITHMS · C++</sub>
-
 <!-- LEETCODE:START -->
-<a href="https://leetcode.com/u/Mohit_Kumar_Rath/"><img src="https://img.shields.io/badge/LeetCode-420%20Problems%20Solved-0891B2?style=for-the-badge&logo=leetcode&logoColor=white" alt="420 LeetCode problems solved" /></a>
-
-**185 Easy · 215 Medium · 20 Hard**
+<table>
+<tr><td align="center" colspan="3"><sub>LEETCODE · TOTAL SOLVED</sub><h1>420</h1></td></tr>
+<tr><td align="center" width="33%"><b>185</b><br/>Easy</td><td align="center" width="33%"><b>215</b><br/>Medium</td><td align="center" width="33%"><b>20</b><br/>Hard</td></tr>
+</table>
 <!-- LEETCODE:END -->
 
-[LeetCode profile](https://leetcode.com/u/Mohit_Kumar_Rath/) · [Solution archive](https://github.com/Mohitkumar44/Leetcode-Solutions) · [DSA practice](https://github.com/Mohitkumar44/DSA_With_C_Plus_Plus)
+[![LeetCode](https://img.shields.io/badge/LeetCode-View%20profile-0f172a?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/Mohit_Kumar_Rath/) [![Solutions](https://img.shields.io/badge/C%2B%2B-Solution%20archive-0f172a?style=for-the-badge&logo=cplusplus&logoColor=22d3ee)](https://github.com/Mohitkumar44/Leetcode-Solutions)
 
-<sub>Problem counts are scheduled to refresh every six hours.</sub>
+<sub>Statistics scheduled to refresh every six hours · No ranks or streaks</sub>
 
 </div>
 
-<details>
-<summary>Explore my DSA practice topics</summary>
+## 04 · Beyond the Code
 
-Arrays, strings, hashing, binary search, two pointers, sliding window, linked lists, stacks, queues, trees, graphs, greedy algorithms, backtracking and dynamic programming.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-</details>
+**Education**
 
-## 04 · Development Journey
+<img src="https://img.shields.io/badge/B.Tech-Information%20Technology-0891b2?style=flat-square" alt="B.Tech Information Technology" />
 
-| Focus | Explore |
-| :--- | :--- |
-| Building and shipping web projects | [Project repositories ↗](https://github.com/Mohitkumar44?tab=repositories) |
-| Practising algorithms with C++ | [Solution archive ↗](https://github.com/Mohitkumar44/Leetcode-Solutions) |
-| Tracking my development progress | [Contribution history ↗](https://github.com/Mohitkumar44#contribution-graph) |
+Rajkiya Engineering College, Banda
 
-## 05 · Education
+2024 — 2028
 
-<details open>
-<summary><b>Rajkiya Engineering College, Banda</b></summary>
+</td>
+<td width="50%" valign="top">
 
-B.Tech — Information Technology  
-2024–2028
+**Current focus**
 
-</details>
+Frontend development · DSA with C++
+
+Building practical projects and preparing for software engineering internships.
+
+[Explore my GitHub activity](https://github.com/Mohitkumar44#contribution-graph)
+
+</td>
+</tr>
+</table>
 
 ---
 
