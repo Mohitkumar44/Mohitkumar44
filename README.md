@@ -12,7 +12,7 @@
 
 ![Career focus](https://img.shields.io/badge/Open%20to-Software%20Engineering%20Internships-0891B2?style=flat-square)
 
-[About](#about-me) · [Skills](#skills--learning) · [Projects](#featured-projects) · [Activity](#github-activity)
+[About](#about-me) · [Skills](#skills--learning) · [Projects](#featured-projects) · [Activity](#development-activity)
 
 </div>
 
@@ -114,13 +114,13 @@ My developer profile, selected work and learning journey.
 
 [Explore all repositories →](https://github.com/Mohitkumar44?tab=repositories)
 
-## GitHub Activity
+## Development Activity
 
 <div align="center">
 
 <a href="https://github.com/Mohitkumar44?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore%20Repositories-0891B2?style=for-the-badge&logo=github" alt="Explore GitHub repositories" /></a>
 
-**654 commits in the last year** · As shown in the latest profile snapshot
+[Contribution history](https://github.com/Mohitkumar44#contribution-graph) · [DSA solutions](https://github.com/Mohitkumar44/Leetcode-Solutions)
 
 </div>
 
@@ -130,7 +130,9 @@ C++ is my primary language for algorithmic problem solving.
 
 <div align="center">
 
-<a href="https://leetcode.com/u/Mohit_Kumar_Rath/"><img width="420" src="https://leetcard.jacoblin.cool/Mohit_Kumar_Rath?theme=dark&amp;font=Fira%20Code" alt="LeetCode problem-solving statistics" /></a>
+<a href="https://leetcode.com/u/Mohit_Kumar_Rath/"><img src="https://img.shields.io/badge/LeetCode-420%2B%20Problems%20Solved-0891B2?style=for-the-badge&logo=leetcode&logoColor=white" alt="420 or more LeetCode problems solved" /></a>
+
+**215 Medium · 20 Hard** — milestones from my latest profile snapshot
 
 </div>
 
