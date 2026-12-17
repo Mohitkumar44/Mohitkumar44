@@ -1,17 +1,18 @@
 <div align="center">
 
-# Hi, I'm Mohit Kumar 👋
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0891b2&height=210&section=header&text=Mohit%20Kumar&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Information%20Technology%20Undergraduate&descAlignY=62&descSize=17" alt="Mohit Kumar — Information Technology Undergraduate" />
 
-### B.Tech IT Student | Frontend Development | DSA & C++
+<a href="https://github.com/Mohitkumar44"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=0891B2&center=true&vCenter=true&width=460&lines=Frontend+Development;DSA+%26+C%2B%2B;Learning+by+Building" alt="Frontend Development, DSA and C++, Learning by Building" /></a>
 
-<p>
-  <a href="https://mohit-kr-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://github.com/Mohitkumar44"><img src="https://img.shields.io/badge/GitHub-Mohitkumar44-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
-  <a href="https://leetcode.com/u/Mohit_Kumar_Rath/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
-  <a href="https://www.linkedin.com/in/mohit-kumar-84354032a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-</p>
+**B.Tech IT · Rajkiya Engineering College, Banda · 2024–2028**
 
-**Information Technology Undergraduate · Rajkiya Engineering College, Banda · 2024–2028**
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://mohit-kr-portfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0369A1?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohit-kumar-84354032a/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-0F172A?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/Mohit_Kumar_Rath/)
+
+![Career focus](https://img.shields.io/badge/Open%20to-Software%20Engineering%20Internships-0891B2?style=flat-square)
+
+[About](#about-me) · [Skills](#skills--learning) · [Projects](#featured-projects) · [Activity](#github-activity)
 
 </div>
 
@@ -19,82 +20,144 @@
 
 ## About Me
 
-I'm a B.Tech Information Technology student interested in building useful software and solving problems through code. My main focus is **frontend development and Data Structures & Algorithms with C++**. Frontend is where I can write code independently. I also explore full-stack and AI applications using AI-assisted development while gradually learning the underlying technologies.
+I'm an IT undergraduate focused on **frontend development and problem solving with C++**. I independently build frontend interfaces with HTML, CSS and JavaScript, and explore full-stack and AI applications through AI-assisted development while learning the underlying technologies.
 
-- Strengthening problem-solving skills through regular DSA practice and LeetCode contests
-- Building frontend interfaces and improving my web development fundamentals
-- Exploring backend development and AI applications through AI-assisted projects
-- Interested in software engineering, clean implementation, and learning by building
-- Currently preparing for software development internships and SDE opportunities
+- Practising data structures and algorithms through LeetCode.
+- Improving frontend fundamentals and building responsive interfaces.
+- Exploring backend development and AI applications.
+- Preparing for software engineering internships.
 
-## Skills & Familiarity
+## Skills & Learning
 
-| Area | Technologies |
-|---|---|
-| Programming | C++, C, Python, Java, JavaScript |
-| DSA | Data Structures, Algorithms, Problem Solving, Competitive Programming |
-| Frontend Development | HTML, CSS, JavaScript |
-| Tools & Deployment | Git, GitHub, VS Code, Vercel, Netlify |
-| Basic Familiarity | Supabase |
-| Exploring | React, Next.js, Tailwind CSS, backend development |
+**Frontend — independent coding**
+
+![HTML](https://img.shields.io/badge/HTML5-0F172A?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS](https://img.shields.io/badge/CSS3-0F172A?style=for-the-badge&logo=css&logoColor=60A5FA)
+![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+
+**Programming & problem solving**
+
+![C++](https://img.shields.io/badge/C%2B%2B-0F172A?style=for-the-badge&logo=cplusplus&logoColor=60A5FA)
+![C](https://img.shields.io/badge/C-0F172A?style=for-the-badge&logo=c&logoColor=60A5FA)
+![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=FFD43B)
+![Java](https://img.shields.io/badge/Java-0F172A?style=for-the-badge&logo=openjdk&logoColor=white)
+
+**Tools & deployment**
+
+![Git](https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-0F172A?style=flat-square&logo=github)
+![VS Code](https://img.shields.io/badge/VS%20Code-0F172A?style=flat-square)
+![Vercel](https://img.shields.io/badge/Vercel-0F172A?style=flat-square&logo=vercel)
+![Netlify](https://img.shields.io/badge/Netlify-0F172A?style=flat-square&logo=netlify)
+
+<details>
+<summary><b>Currently learning & exploring</b></summary>
+
+- **Basic familiarity:** Supabase
+- **Exploring:** React, Next.js, Tailwind CSS and backend development
+- **AI-assisted development:** experimenting with full-stack applications and AI agent evaluation
+
+</details>
 
 ## Featured Projects
 
-My projects include frontend work and AI-assisted experiments with full-stack and AI applications. Project technologies do not necessarily represent skills I can use independently.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### AgentGuard — AI Agent Evaluation & Reliability Engine
-An AI-assisted project exploring agent testing, execution traces, failure classification, and reliability scoring.
+### AgentGuard
 
-[Repository](https://github.com/Mohitkumar44/AI_Agent_Evaluation_-_Reliability_Engine)
+![AI-assisted](https://img.shields.io/badge/AI--assisted-0891B2?style=flat-square)
 
-### SpendWise — Student Expense Tracker
-A full-stack expense tracker with authentication, expense management, monthly budgets, and spending analytics. Developed as an AI-assisted full-stack project.
+AI agent evaluation project exploring execution traces, failure classification and reliability scoring.
 
-[Repository](https://github.com/Mohitkumar44/Full-Stack_Mini_Project_and_Deployment)
+[View repository ↗](https://github.com/Mohitkumar44/AI_Agent_Evaluation_-_Reliability_Engine)
 
-### FindIt — Lost & Found Platform
-A web application concept that helps users report, discover, and reconnect with lost items.
+</td>
+<td width="50%" valign="top">
 
-[Repository](https://github.com/Mohitkumar44/item-finder-hero)
+### SpendWise
+
+![AI-assisted](https://img.shields.io/badge/AI--assisted-0891B2?style=flat-square)
+
+Student expense tracker with authentication, monthly budgets and spending analytics.
+
+[View repository ↗](https://github.com/Mohitkumar44/Full-Stack_Mini_Project_and_Deployment)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### FindIt
+
+Lost and found web application concept for reporting and discovering lost items.
+
+[View repository ↗](https://github.com/Mohitkumar44/item-finder-hero)
+
+</td>
+<td width="50%" valign="top">
 
 ### Personal Portfolio
-A central place to explore my profile, skills, selected work, and development journey.
 
-[Live Portfolio](https://mohit-kr-portfolio.vercel.app/) · [Source Code](https://github.com/Mohitkumar44/mohit-kumar-portfolio)
+My developer profile, selected work and learning journey.
+
+[Live website ↗](https://mohit-kr-portfolio.vercel.app/) · [Source](https://github.com/Mohitkumar44/mohit-kumar-portfolio)
+
+</td>
+</tr>
+</table>
+
+[Explore all repositories →](https://github.com/Mohitkumar44?tab=repositories)
+
+## GitHub Activity
+
+<div align="center">
+
+<a href="https://github.com/Mohitkumar44"><img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mohitkumar44&bg_color=0f172a&color=94a3b8&line=22d3ee&point=ffffff&hide_border=true&area=true" alt="GitHub contribution activity graph" /></a>
+
+<a href="https://github.com/Mohitkumar44?tab=repositories"><img width="48%" src="https://github-readme-stats.vercel.app/api?username=Mohitkumar44&show_icons=true&hide_border=true&bg_color=0f172a&title_color=22d3ee&text_color=e2e8f0&icon_color=22d3ee" alt="GitHub statistics" /></a>
+<a href="https://github.com/Mohitkumar44"><img width="48%" src="https://streak-stats.demolab.com?user=Mohitkumar44&theme=dark&hide_border=true&background=0F172A&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE" alt="GitHub contribution streak" /></a>
+
+</div>
 
 ## DSA & Problem Solving
 
-I use **C++** as my primary language for algorithmic problem solving and regularly practise topics such as:
+C++ is my primary language for algorithmic problem solving.
 
-- Arrays, Strings, Hashing, and Binary Search
-- Two Pointers and Sliding Window
-- Linked Lists, Stacks, Queues, and Trees
-- Graphs, Greedy Algorithms, and Backtracking
-- Dynamic Programming
-
-<p>
-  <a href="https://leetcode.com/u/Mohit_Kumar_Rath/"><img src="https://img.shields.io/badge/LeetCode-Mohit__Kumar__Rath-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode profile"/></a>
-</p>
+[![LeetCode Profile](https://img.shields.io/badge/LeetCode-View%20Profile-0F172A?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/Mohit_Kumar_Rath/)
 
 [LeetCode Solutions](https://github.com/Mohitkumar44/Leetcode-Solutions) · [DSA with C++](https://github.com/Mohitkumar44/DSA_With_C_Plus_Plus)
 
+<details>
+<summary><b>Topics I practise</b></summary>
+
+- Arrays, strings, hashing and binary search
+- Two pointers and sliding window
+- Linked lists, stacks, queues and trees
+- Graphs, greedy algorithms and backtracking
+- Dynamic programming
+
+</details>
+
 ## Education
 
-**Rajkiya Engineering College, Banda**  
+<details open>
+<summary><b>Rajkiya Engineering College, Banda</b></summary>
+
 B.Tech — Information Technology  
 2024–2028
 
-## Connect
+</details>
 
-<p align="center">
-  <a href="https://mohit-kr-portfolio.vercel.app/">Portfolio</a> •
-  <a href="https://www.linkedin.com/in/mohit-kumar-84354032a/">LinkedIn</a> •
-  <a href="https://leetcode.com/u/Mohit_Kumar_Rath/">LeetCode</a> •
-  <a href="https://github.com/Mohitkumar44">GitHub</a>
-</p>
+---
 
 <div align="center">
 
 **Build. Solve. Learn. Repeat.**
+
+[Portfolio](https://mohit-kr-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/mohit-kumar-84354032a/) · [LeetCode](https://leetcode.com/u/Mohit_Kumar_Rath/)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0891b2&height=100&section=footer" alt="" />
 
 </div>
