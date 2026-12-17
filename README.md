@@ -20,7 +20,7 @@
 
 ## About Me
 
-<img align="right" width="220" src="https://raw.githubusercontent.com/Mohitkumar44/mohit-kumar-portfolio/main/artifacts/portfolio/src/assets/profile.png" alt="Mohit Kumar" />
+<img align="right" width="220" src="https://raw.githubusercontent.com/Mohitkumar44/Mohitkumar44/main/assets/coding.svg" alt="Animated coding workspace" />
 
 I'm an IT undergraduate focused on **frontend development and problem solving with C++**. I independently build frontend interfaces with HTML, CSS and JavaScript, and explore full-stack and AI applications through AI-assisted development while learning the underlying technologies.
 
@@ -118,9 +118,9 @@ My developer profile, selected work and learning journey.
 
 <div align="center">
 
-<a href="https://github.com/Mohitkumar44"><img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mohitkumar44&bg_color=0f172a&color=94a3b8&line=22d3ee&point=ffffff&hide_border=true&area=true" alt="GitHub contribution activity graph" /></a>
+<a href="https://github.com/Mohitkumar44?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore%20Repositories-0891B2?style=for-the-badge&logo=github" alt="Explore GitHub repositories" /></a>
 
-<a href="https://github.com/Mohitkumar44?tab=repositories"><img width="70%" src="https://github-readme-stats.vercel.app/api?hide_rank=true&hide=stars,issues,prs,contribs&username=Mohitkumar44&show_icons=true&hide_border=true&bg_color=0f172a&title_color=22d3ee&text_color=e2e8f0&icon_color=22d3ee" alt="GitHub statistics" /></a>
+**654 commits in the last year** · As shown in the latest profile snapshot
 
 </div>
 
