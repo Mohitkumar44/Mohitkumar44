@@ -12,7 +12,7 @@
 
 ![Career focus](https://img.shields.io/badge/Open%20to-Software%20Engineering%20Internships-0891B2?style=flat-square)
 
-[About](#about-me) · [Skills](#skills--learning) · [Projects](#featured-projects) · [Activity](#development-activity)
+[About](#about-me) · [Toolkit](#01--technical-toolkit) · [Work](#02--selected-work) · [DSA](#03--problem-solving) · [Journey](#04--development-journey)
 
 </div>
 
@@ -31,104 +31,119 @@ I'm an IT undergraduate focused on **frontend development and problem solving wi
 
 <br clear="all" />
 
-## Skills & Learning
-
-**Frontend — independent coding**
-
-![HTML](https://img.shields.io/badge/HTML5-0F172A?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS](https://img.shields.io/badge/CSS3-0F172A?style=for-the-badge&logo=css&logoColor=60A5FA)
-![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-
-**Programming & problem solving**
-
-![C++](https://img.shields.io/badge/C%2B%2B-0F172A?style=for-the-badge&logo=cplusplus&logoColor=60A5FA)
-![C](https://img.shields.io/badge/C-0F172A?style=for-the-badge&logo=c&logoColor=60A5FA)
-![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=FFD43B)
-![Java](https://img.shields.io/badge/Java-0F172A?style=for-the-badge&logo=openjdk&logoColor=white)
-
-**Tools & deployment**
-
-![Git](https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-0F172A?style=flat-square&logo=github)
-![VS Code](https://img.shields.io/badge/VS%20Code-0F172A?style=flat-square)
-![Vercel](https://img.shields.io/badge/Vercel-0F172A?style=flat-square&logo=vercel)
-![Netlify](https://img.shields.io/badge/Netlify-0F172A?style=flat-square&logo=netlify)
-
-<details>
-<summary><b>Currently learning & exploring</b></summary>
-
-- **Basic familiarity:** Supabase
-- **Exploring:** React, Next.js, Tailwind CSS and backend development
-- **AI-assisted development:** experimenting with full-stack applications and AI agent evaluation
-
-</details>
-
-## Featured Projects
+## 01 · Technical Toolkit
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### AgentGuard
+**Frontend development**
 
-![AI-assisted](https://img.shields.io/badge/AI--assisted-0891B2?style=flat-square)
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="HTML, CSS, JavaScript" />
 
-AI agent evaluation project exploring execution traces, failure classification and reliability scoring.
+HTML · CSS · JavaScript
 
-[View repository ↗](https://github.com/Mohitkumar44/AI_Agent_Evaluation_-_Reliability_Engine)
+Independent frontend coding and responsive interfaces.
 
 </td>
 <td width="50%" valign="top">
 
-### SpendWise
+**Programming & DSA**
 
-![AI-assisted](https://img.shields.io/badge/AI--assisted-0891B2?style=flat-square)
+<img src="https://skillicons.dev/icons?i=cpp,c,python,java&theme=dark" alt="C++, C, Python, Java" />
 
-Student expense tracker with authentication, monthly budgets and spending analytics.
+C++ · C · Python · Java
 
-[View repository ↗](https://github.com/Mohitkumar44/Full-Stack_Mini_Project_and_Deployment)
+C++ is my primary problem-solving language.
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td valign="top">
 
-### FindIt
+**Developer tools**
 
-Lost and found web application concept for reporting and discovering lost items.
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,netlify&theme=dark" alt="Git, GitHub, VS Code, Vercel, Netlify" />
 
-[View repository ↗](https://github.com/Mohitkumar44/item-finder-hero)
+Version control, development and deployment.
 
 </td>
-<td width="50%" valign="top">
+<td valign="top">
 
-### Personal Portfolio
+**Learning & exploration**
 
-My developer profile, selected work and learning journey.
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,supabase&theme=dark" alt="React, Next.js, Tailwind CSS, Supabase" />
 
-[Live website ↗](https://mohit-kr-portfolio.vercel.app/) · [Source](https://github.com/Mohitkumar44/mohit-kumar-portfolio)
+Exploring React, Next.js and Tailwind CSS; basic familiarity with Supabase. AI-assisted full-stack projects.
 
 </td>
 </tr>
 </table>
 
-[Explore all repositories →](https://github.com/Mohitkumar44?tab=repositories)
+## 02 · Selected Work
 
-## Development Activity
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<div align="center">
+<sub>01 / AI-ASSISTED APPLICATION</sub>
 
-<a href="https://github.com/Mohitkumar44?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore%20Repositories-0891B2?style=for-the-badge&logo=github" alt="Explore GitHub repositories" /></a>
+### AgentGuard
 
-[Contribution history](https://github.com/Mohitkumar44#contribution-graph) · [DSA solutions](https://github.com/Mohitkumar44/Leetcode-Solutions)
+AI agent evaluation, execution traces, failure classification and reliability scoring.
+
+[![Source](https://img.shields.io/badge/Explore%20project-0f172a?style=for-the-badge&logo=github&logoColor=22d3ee)](https://github.com/Mohitkumar44/AI_Agent_Evaluation_-_Reliability_Engine)
+
+</td>
+<td width="50%" valign="top">
+
+<sub>02 / AI-ASSISTED APPLICATION</sub>
+
+### SpendWise
+
+Student expense tracker with authentication, monthly budgets and spending analytics.
+
+[![Source](https://img.shields.io/badge/Explore%20project-0f172a?style=for-the-badge&logo=github&logoColor=22d3ee)](https://github.com/Mohitkumar44/Full-Stack_Mini_Project_and_Deployment)
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+<sub>03 / WEB APPLICATION</sub>
+
+### FindIt
+
+Lost and found platform concept for reporting and discovering lost items.
+
+[![Source](https://img.shields.io/badge/Explore%20project-0f172a?style=for-the-badge&logo=github&logoColor=22d3ee)](https://github.com/Mohitkumar44/item-finder-hero)
+
+</td>
+<td valign="top">
+
+<sub>04 / PERSONAL WEBSITE</sub>
+
+### Portfolio
+
+My developer profile, selected work and learning journey.
+
+[![Live](https://img.shields.io/badge/Live%20website-0891b2?style=for-the-badge&logo=vercel&logoColor=white)](https://mohit-kr-portfolio.vercel.app/) [Source](https://github.com/Mohitkumar44/mohit-kumar-portfolio)
+
+</td>
+</tr>
+</table>
+
+<div align="right">
+
+[All repositories →](https://github.com/Mohitkumar44?tab=repositories)
 
 </div>
 
-## DSA & Problem Solving
-
-C++ is my primary language for algorithmic problem solving.
+## 03 · Problem Solving
 
 <div align="center">
+
+<sub>DATA STRUCTURES & ALGORITHMS · C++</sub>
 
 <!-- LEETCODE:START -->
 <a href="https://leetcode.com/u/Mohit_Kumar_Rath/"><img src="https://img.shields.io/badge/LeetCode-420%20Problems%20Solved-0891B2?style=for-the-badge&logo=leetcode&logoColor=white" alt="420 LeetCode problems solved" /></a>
@@ -136,24 +151,28 @@ C++ is my primary language for algorithmic problem solving.
 **185 Easy · 215 Medium · 20 Hard**
 <!-- LEETCODE:END -->
 
+[LeetCode profile](https://leetcode.com/u/Mohit_Kumar_Rath/) · [Solution archive](https://github.com/Mohitkumar44/Leetcode-Solutions) · [DSA practice](https://github.com/Mohitkumar44/DSA_With_C_Plus_Plus)
+
+<sub>Problem counts are scheduled to refresh every six hours.</sub>
+
 </div>
 
-[![LeetCode Profile](https://img.shields.io/badge/LeetCode-View%20Profile-0F172A?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/Mohit_Kumar_Rath/)
-
-[LeetCode Solutions](https://github.com/Mohitkumar44/Leetcode-Solutions) · [DSA with C++](https://github.com/Mohitkumar44/DSA_With_C_Plus_Plus)
-
 <details>
-<summary><b>Topics I practise</b></summary>
+<summary>Explore my DSA practice topics</summary>
 
-- Arrays, strings, hashing and binary search
-- Two pointers and sliding window
-- Linked lists, stacks, queues and trees
-- Graphs, greedy algorithms and backtracking
-- Dynamic programming
+Arrays, strings, hashing, binary search, two pointers, sliding window, linked lists, stacks, queues, trees, graphs, greedy algorithms, backtracking and dynamic programming.
 
 </details>
 
-## Education
+## 04 · Development Journey
+
+| Focus | Explore |
+| :--- | :--- |
+| Building and shipping web projects | [Project repositories ↗](https://github.com/Mohitkumar44?tab=repositories) |
+| Practising algorithms with C++ | [Solution archive ↗](https://github.com/Mohitkumar44/Leetcode-Solutions) |
+| Tracking my development progress | [Contribution history ↗](https://github.com/Mohitkumar44#contribution-graph) |
+
+## 05 · Education
 
 <details open>
 <summary><b>Rajkiya Engineering College, Banda</b></summary>
