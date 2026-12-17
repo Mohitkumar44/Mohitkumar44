@@ -20,9 +20,10 @@ assert counts["All"] == sum(counts[k] for k in ("Easy", "Medium", "Hard"))
 path = Path("README.md")
 old = path.read_text(encoding="utf-8")
 block = f"""<!-- LEETCODE:START -->
-<a href="https://leetcode.com/u/Mohit_Kumar_Rath/"><img src="https://img.shields.io/badge/LeetCode-{counts['All']}%20Problems%20Solved-0891B2?style=for-the-badge&logo=leetcode&logoColor=white" alt="{counts['All']} LeetCode problems solved" /></a>
-
-**{counts['Easy']} Easy · {counts['Medium']} Medium · {counts['Hard']} Hard**
+<table>
+<tr><td align="center" colspan="3"><sub>LEETCODE · TOTAL SOLVED</sub><h1>{counts['All']}</h1></td></tr>
+<tr><td align="center" width="33%"><b>{counts['Easy']}</b><br/>Easy</td><td align="center" width="33%"><b>{counts['Medium']}</b><br/>Medium</td><td align="center" width="33%"><b>{counts['Hard']}</b><br/>Hard</td></tr>
+</table>
 <!-- LEETCODE:END -->"""
 new, n = re.subn(r"<!-- LEETCODE:START -->.*?<!-- LEETCODE:END -->", lambda _: block, old, flags=re.S)
 if n != 1:
