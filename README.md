@@ -20,12 +20,16 @@
 
 ## About Me
 
+<img align="right" width="220" src="https://raw.githubusercontent.com/Mohitkumar44/mohit-kumar-portfolio/main/artifacts/portfolio/src/assets/profile.png" alt="Mohit Kumar" />
+
 I'm an IT undergraduate focused on **frontend development and problem solving with C++**. I independently build frontend interfaces with HTML, CSS and JavaScript, and explore full-stack and AI applications through AI-assisted development while learning the underlying technologies.
 
 - Practising data structures and algorithms through LeetCode.
 - Improving frontend fundamentals and building responsive interfaces.
 - Exploring backend development and AI applications.
 - Preparing for software engineering internships.
+
+<br clear="all" />
 
 ## Skills & Learning
 
@@ -116,14 +120,19 @@ My developer profile, selected work and learning journey.
 
 <a href="https://github.com/Mohitkumar44"><img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mohitkumar44&bg_color=0f172a&color=94a3b8&line=22d3ee&point=ffffff&hide_border=true&area=true" alt="GitHub contribution activity graph" /></a>
 
-<a href="https://github.com/Mohitkumar44?tab=repositories"><img width="48%" src="https://github-readme-stats.vercel.app/api?username=Mohitkumar44&show_icons=true&hide_border=true&bg_color=0f172a&title_color=22d3ee&text_color=e2e8f0&icon_color=22d3ee" alt="GitHub statistics" /></a>
-<a href="https://github.com/Mohitkumar44"><img width="48%" src="https://streak-stats.demolab.com?user=Mohitkumar44&theme=dark&hide_border=true&background=0F172A&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE" alt="GitHub contribution streak" /></a>
+<a href="https://github.com/Mohitkumar44?tab=repositories"><img width="70%" src="https://github-readme-stats.vercel.app/api?hide_rank=true&hide=stars,issues,prs,contribs&username=Mohitkumar44&show_icons=true&hide_border=true&bg_color=0f172a&title_color=22d3ee&text_color=e2e8f0&icon_color=22d3ee" alt="GitHub statistics" /></a>
 
 </div>
 
 ## DSA & Problem Solving
 
 C++ is my primary language for algorithmic problem solving.
+
+<div align="center">
+
+<a href="https://leetcode.com/u/Mohit_Kumar_Rath/"><img width="420" src="https://leetcard.jacoblin.cool/Mohit_Kumar_Rath?theme=dark&amp;font=Fira%20Code" alt="LeetCode problem-solving statistics" /></a>
+
+</div>
 
 [![LeetCode Profile](https://img.shields.io/badge/LeetCode-View%20Profile-0F172A?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/Mohit_Kumar_Rath/)
 
