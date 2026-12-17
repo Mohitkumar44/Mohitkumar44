@@ -131,7 +131,7 @@ C++ is my primary language for algorithmic problem solving.
 <div align="center">
 
 <!-- LEETCODE:START -->
-<a href="https://leetcode.com/u/Mohit_Kumar_Rath/"><img src="https://img.shields.io/badge/LeetCode-420%2B%20Problems%20Solved-0891B2?style=for-the-badge&logo=leetcode&logoColor=white" alt="420 or more LeetCode problems solved" /></a>
+<a href="https://leetcode.com/u/Mohit_Kumar_Rath/"><img src="https://img.shields.io/badge/LeetCode-420%20Problems%20Solved-0891B2?style=for-the-badge&logo=leetcode&logoColor=white" alt="420 LeetCode problems solved" /></a>
 
 **185 Easy · 215 Medium · 20 Hard**
 <!-- LEETCODE:END -->
