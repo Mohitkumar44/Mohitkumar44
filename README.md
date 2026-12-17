@@ -2,7 +2,7 @@
 
 # Hi, I'm Mohit Kumar 👋
 
-### B.Tech IT Student | Software Development | DSA & C++
+### B.Tech IT Student | Full-Stack Development | AI Applications | DSA & C++
 
 <p>
   <a href="https://mohit-kr-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
@@ -19,10 +19,11 @@
 
 ## About Me
 
-I'm a B.Tech Information Technology student interested in building useful software and solving problems through code. My primary focus is **Data Structures & Algorithms with C++**, alongside front-end development and practical software projects.
+I'm a B.Tech Information Technology student interested in building useful software and solving problems through code. I focus on **Data Structures & Algorithms with C++**, full-stack web development, and AI-powered applications.
 
 - Strengthening problem-solving skills through regular DSA practice and LeetCode contests
-- Building web applications and exploring backend development
+- Building full-stack applications with APIs, authentication, and databases
+- Exploring AI agent evaluation, reliability, and testing
 - Interested in software engineering, clean implementation, and learning by building
 - Currently preparing for software development internships and SDE opportunities
 
@@ -32,30 +33,26 @@ I'm a B.Tech Information Technology student interested in building useful softwa
 |---|---|
 | Programming | C++, C, Python, Java, JavaScript |
 | DSA | Data Structures, Algorithms, Problem Solving, Competitive Programming |
-| Web Development | HTML, CSS, JavaScript, React, Next.js, Tailwind CSS |
-| Tools & Platforms | Git, GitHub, VS Code, Linux, Docker |
+| Web Development | HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS |
+| Backend & Databases | REST APIs, FastAPI, PostgreSQL, Supabase |
+| Tools & Platforms | Git, GitHub, VS Code, Linux, Docker, Vercel, Netlify |
 
 ## Featured Projects
 
-### AI Agent Evaluation & Reliability Engine
-An evaluation-focused project for testing AI agent behaviour, collecting execution traces, analysing failures, and assessing reliability.
+### AgentGuard — AI Agent Evaluation & Reliability Engine
+An AI agent testing platform focused on adversarial scenarios, sandboxed execution, trace analysis, failure classification, and reliability scoring.
 
 [Repository](https://github.com/Mohitkumar44/AI_Agent_Evaluation_-_Reliability_Engine)
+
+### SpendWise — Student Expense Tracker
+A full-stack expense tracker with authentication, expense management, monthly budgets, and spending analytics. Built with Next.js, TypeScript, and Supabase (PostgreSQL).
+
+[Repository](https://github.com/Mohitkumar44/Full-Stack_Mini_Project_and_Deployment)
 
 ### FindIt — Lost & Found Platform
 A web application concept that helps users report, discover, and reconnect with lost items.
 
 [Repository](https://github.com/Mohitkumar44/item-finder-hero)
-
-### AI-Powered Web Application
-A web project exploring the integration of AI-powered functionality into a user-facing application.
-
-[Repository](https://github.com/Mohitkumar44/AI-Powered-Web-Application)
-
-### REC Banda Website
-A college website clone built to practise front-end development and recreate a real-world institutional interface.
-
-[Repository](https://github.com/Mohitkumar44/REC-Banda-Clone-Website)
 
 ### Personal Portfolio
 A central place to explore my profile, skills, selected work, and development journey.
@@ -75,6 +72,8 @@ I use **C++** as my primary language for algorithmic problem solving and regular
 <p>
   <a href="https://leetcode.com/u/Mohit_Kumar_Rath/"><img src="https://img.shields.io/badge/LeetCode-Mohit__Kumar__Rath-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode profile"/></a>
 </p>
+
+[LeetCode Solutions](https://github.com/Mohitkumar44/Leetcode-Solutions) · [DSA with C++](https://github.com/Mohitkumar44/DSA_With_C_Plus_Plus)
 
 ## Education
 
