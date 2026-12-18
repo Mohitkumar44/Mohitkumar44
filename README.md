@@ -145,8 +145,8 @@ My developer profile, selected work and learning journey.
 
 <!-- LEETCODE:START -->
 <table>
-<tr><td align="center" colspan="3"><sub>LEETCODE · TOTAL SOLVED</sub><h1>420</h1></td></tr>
-<tr><td align="center" width="33%"><b>185</b><br/>Easy</td><td align="center" width="33%"><b>215</b><br/>Medium</td><td align="center" width="33%"><b>20</b><br/>Hard</td></tr>
+<tr><td align="center" colspan="3"><sub>LEETCODE · TOTAL SOLVED</sub><h1>421</h1></td></tr>
+<tr><td align="center" width="33%"><b>185</b><br/>Easy</td><td align="center" width="33%"><b>216</b><br/>Medium</td><td align="center" width="33%"><b>20</b><br/>Hard</td></tr>
 </table>
 <!-- LEETCODE:END -->
 
