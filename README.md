@@ -86,24 +86,24 @@ Exploring React, Next.js and Tailwind CSS; basic familiarity with Supabase. AI-a
 <tr>
 <td width="50%" valign="top">
 
-<sub>01 / AI-ASSISTED APPLICATION</sub>
+<sub>01 / PYTHON PROJECT</sub>
 
-### AgentGuard
+### Python Video Downloaders
 
-AI agent evaluation, execution traces, failure classification and reliability scoring.
+Python-based video downloading tools.
 
-[![Source](https://img.shields.io/badge/Explore%20project-0f172a?style=for-the-badge&logo=github&logoColor=22d3ee)](https://github.com/Mohitkumar44/AI_Agent_Evaluation_-_Reliability_Engine)
+[Source](https://github.com/Mohitkumar44/Different-Video-Downloaders)
 
 </td>
 <td width="50%" valign="top">
 
-<sub>02 / AI-ASSISTED APPLICATION</sub>
+<sub>02 / WEB PROJECT</sub>
 
-### SpendWise
+### REC Banda Website Clone
 
-Student expense tracker with authentication, monthly budgets and spending analytics.
+Responsive institutional website clone using HTML and CSS.
 
-[![Source](https://img.shields.io/badge/Explore%20project-0f172a?style=for-the-badge&logo=github&logoColor=22d3ee)](https://github.com/Mohitkumar44/Full-Stack_Mini_Project_and_Deployment)
+[Source](https://github.com/Mohitkumar44/REC-Banda-Clone-Website)
 
 </td>
 </tr>
