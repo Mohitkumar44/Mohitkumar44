@@ -12,7 +12,7 @@
 
 ![Career focus](https://img.shields.io/badge/Open%20to-Software%20Engineering%20Internships-0891B2?style=flat-square)
 
-[About](#about-me) · [Toolkit](#01--technical-toolkit) · [Work](#02--selected-work) · [DSA](#03--coding--problem-solving) · [Education](#04--beyond-the-code)
+[About](#about-me) · [Toolkit](#01--technical-toolkit) · [Practice](#02--learning--practice) · [DSA](#03--coding--problem-solving) · [Education](#04--beyond-the-code)
 
 </div>
 
@@ -22,7 +22,7 @@
 
 <img align="right" width="230" src="https://raw.githubusercontent.com/Mohitkumar44/Mohitkumar44/main/assets/workspace.svg" alt="Animated abstract developer workspace" />
 
-I'm an IT undergraduate focused on **frontend development and problem solving with C++**. I independently build frontend interfaces with HTML, CSS and JavaScript, and explore full-stack and AI applications through AI-assisted development while learning the underlying technologies.
+I'm an IT undergraduate focused on **frontend development and problem solving with C++**. I am learning HTML, CSS and JavaScript and practising programming fundamentals.
 
 - Practising data structures and algorithms through LeetCode.
 - Improving frontend fundamentals and building responsive interfaces.
@@ -43,7 +43,7 @@ I'm an IT undergraduate focused on **frontend development and problem solving wi
 
 HTML · CSS · JavaScript
 
-Independent frontend coding and responsive interfaces.
+Learning frontend fundamentals and responsive layouts.
 
 </td>
 <td width="50%" valign="top">
@@ -74,70 +74,17 @@ Version control, development and deployment.
 
 <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,supabase&theme=dark" alt="React, Next.js, Tailwind CSS, Supabase" />
 
-Exploring React, Next.js and Tailwind CSS; basic familiarity with Supabase. AI-assisted full-stack projects.
+Exploring web development technologies.
 
 </td>
 </tr>
 </table>
 
-## 02 · Selected Work
+## 02 · Learning & Practice
 
-<table>
-<tr>
-<td width="50%" valign="top">
+I use GitHub to keep coding exercises, learning notes and experiments. These repositories are work in progress, not a showcase of completed applications.
 
-<sub>01 / PYTHON PROJECT</sub>
-
-### Python Video Downloaders
-
-Python-based video downloading tools.
-
-[Source](https://github.com/Mohitkumar44/Different-Video-Downloaders)
-
-</td>
-<td width="50%" valign="top">
-
-<sub>02 / WEB PROJECT</sub>
-
-### REC Banda Website Clone
-
-Responsive institutional website clone using HTML and CSS.
-
-[Source](https://github.com/Mohitkumar44/REC-Banda-Clone-Website)
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-<sub>03 / WEB APPLICATION</sub>
-
-### FindIt
-
-Lost and found platform concept for reporting and discovering lost items.
-
-[![Source](https://img.shields.io/badge/Explore%20project-0f172a?style=for-the-badge&logo=github&logoColor=22d3ee)](https://github.com/Mohitkumar44/item-finder-hero)
-
-</td>
-<td valign="top">
-
-<sub>04 / PERSONAL WEBSITE</sub>
-
-### Portfolio
-
-My developer profile, selected work and learning journey.
-
-[![Live](https://img.shields.io/badge/Live%20website-0891b2?style=for-the-badge&logo=vercel&logoColor=white)](https://mohit-kr-portfolio.vercel.app/) [Source](https://github.com/Mohitkumar44/mohit-kumar-portfolio)
-
-</td>
-</tr>
-</table>
-
-<div align="right">
-
-[All repositories →](https://github.com/Mohitkumar44?tab=repositories)
-
-</div>
+[Browse repositories](https://github.com/Mohitkumar44?tab=repositories)
 
 ## 03 · Coding & Problem Solving
 
@@ -177,7 +124,7 @@ Rajkiya Engineering College, Banda
 
 Frontend development · DSA with C++
 
-Building practical projects and preparing for software engineering internships.
+Learning programming fundamentals and preparing for software engineering internships.
 
 [Explore my GitHub activity](https://github.com/Mohitkumar44#contribution-graph)
 
