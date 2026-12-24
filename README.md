@@ -92,8 +92,8 @@ I use GitHub to keep coding exercises, learning notes and experiments. These rep
 
 <!-- LEETCODE:START -->
 <table>
-<tr><td align="center" colspan="3"><sub>LEETCODE · TOTAL SOLVED</sub><h1>429</h1></td></tr>
-<tr><td align="center" width="33%"><b>187</b><br/>Easy</td><td align="center" width="33%"><b>222</b><br/>Medium</td><td align="center" width="33%"><b>20</b><br/>Hard</td></tr>
+<tr><td align="center" colspan="3"><sub>LEETCODE · TOTAL SOLVED</sub><h1>430</h1></td></tr>
+<tr><td align="center" width="33%"><b>187</b><br/>Easy</td><td align="center" width="33%"><b>223</b><br/>Medium</td><td align="center" width="33%"><b>20</b><br/>Hard</td></tr>
 </table>
 <!-- LEETCODE:END -->
 
